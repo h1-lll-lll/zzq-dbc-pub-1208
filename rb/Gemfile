@@ -1,3 +1,4 @@
 source "https://rubygems.org"
 
 gem "quokkaberry-dbc-g-o7k1zo", "1"
+gem "zzqpriv", git: "https://github.com/h1-lll-lll/zzq-dbc-priv-1208"
